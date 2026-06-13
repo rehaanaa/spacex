@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A modern landing page showcasing SpaceX programs including Starship, Starlink, Falcon, Dragon, and lunar exploration."
+    />
+    <title>SpaceX Projects Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="SpaceX Projects home">
+        <span class="brand-mark">SX</span>
+        <span>SpaceX Projects</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#projects">Projects</a>
+        <a href="#mission">Mission</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#game">Game</a>
+      </nav>
+      <a class="header-cta" href="#game">Play</a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Reusable rockets · Orbital internet · Deep-space ambition</p>
+          <h1 id="hero-title">Building the next chapter of space transportation.</h1>
+          <p class="hero-text">
+            Explore a sleek overview of SpaceX's major programs, from Starship and
+            Starlink to Falcon, Dragon, and lunar mission architecture.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects</a>
+            <a class="button button-secondary" href="#mission">Learn the mission</a>
+            <a class="button button-ghost" href="#game">Play mission game</a>
+          </div>
+          <div class="metrics" aria-label="SpaceX project highlights">
+            <div>
+              <strong>5+</strong>
+              <span>Core programs</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Global connectivity goal</span>
+            </div>
+            <div>
+              <strong>Mars</strong>
+              <span>Long-term destination</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="planet"></div>
+          <div class="rocket-card">
+            <span class="status-dot"></span>
+            <p>Launch system</p>
+            <strong>Starship</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" id="mission" aria-labelledby="mission-title">
+        <div>
+          <p class="eyebrow">Mission profile</p>
+          <h2 id="mission-title">A connected architecture for Earth orbit, the Moon, and Mars.</h2>
+        </div>
+        <p>
+          SpaceX projects work together as an ecosystem: Falcon and Dragon support
+          reliable orbital operations, Starlink expands satellite internet, and
+          Starship targets fully reusable heavy-lift missions for future exploration.
+        </p>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Featured programs</p>
+          <h2 id="projects-title">Major SpaceX projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card starship">
+            <div class="card-icon">01</div>
+            <h3>Starship</h3>
+            <p>
+              Fully reusable launch system designed for high-capacity cargo,
+              Starlink deployment, Moon missions, and eventual Mars transport.
+            </p>
+            <span>Heavy-lift · reusable</span>
+          </article>
+          <article class="project-card starlink">
+            <div class="card-icon">02</div>
+            <h3>Starlink</h3>
+            <p>
+              Low-Earth-orbit satellite internet constellation built to deliver
+              broadband connectivity across homes, businesses, mobility, and remote regions.
+            </p>
+            <span>Satellite internet</span>
+          </article>
+          <article class="project-card falcon">
+            <div class="card-icon">03</div>
+            <h3>Falcon 9 & Heavy</h3>
+            <p>
+              Operational reusable rockets serving commercial, government,
+              rideshare, Starlink, and science missions with proven booster recovery.
+            </p>
+            <span>Launch services</span>
+          </article>
+          <article class="project-card dragon">
+            <div class="card-icon">04</div>
+            <h3>Dragon</h3>
+            <p>
+              Crew and cargo spacecraft supporting human spaceflight and resupply
+              missions to low Earth orbit destinations like the ISS.
+            </p>
+            <span>Crew · cargo</span>
+          </article>
+        </div>
+      </section>
+
+
+
+      <section class="section game-section" id="game" aria-labelledby="game-title">
+        <div class="game-panel">
+          <div class="game-copy">
+            <p class="eyebrow">Interactive feature</p>
+            <h2 id="game-title">Build your launch mission</h2>
+            <p>
+              Pick one card from each mission phase to assemble a SpaceX-inspired
+              launch profile. Your choices update the mission readout instantly.
+            </p>
+            <div class="mission-readout" aria-live="polite">
+              <span>Mission score</span>
+              <strong id="mission-score">0</strong>
+              <p id="mission-status">Select cards to begin mission planning.</p>
+            </div>
+          </div>
+
+          <div class="mission-game" aria-label="SpaceX mission builder game">
+            <fieldset class="game-card-group">
+              <legend>1. Choose vehicle</legend>
+              <label class="choice-card">
+                <input type="radio" name="vehicle" value="35" data-label="Starship heavy-lift vehicle" />
+                <span>Starship</span>
+                <small>Maximum ambition and reusable scale.</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="vehicle" value="25" data-label="Falcon 9 launch vehicle" />
+                <span>Falcon 9</span>
+                <small>Proven orbital launch workhorse.</small>
+              </label>
+            </fieldset>
+
+            <fieldset class="game-card-group">
+              <legend>2. Choose payload</legend>
+              <label class="choice-card">
+                <input type="radio" name="payload" value="30" data-label="Starlink satellite stack" />
+                <span>Starlink stack</span>
+                <small>Expand low-Earth-orbit internet coverage.</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="payload" value="28" data-label="Dragon crew capsule" />
+                <span>Dragon crew</span>
+                <small>Support human spaceflight operations.</small>
+              </label>
+            </fieldset>
+
+            <fieldset class="game-card-group">
+              <legend>3. Choose destination</legend>
+              <label class="choice-card">
+                <input type="radio" name="destination" value="20" data-label="low Earth orbit" />
+                <span>LEO</span>
+                <small>Fast orbital deployment profile.</small>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="destination" value="35" data-label="lunar transfer route" />
+                <span>Moon</span>
+                <small>Higher-risk exploration architecture.</small>
+              </label>
+            </fieldset>
+          </div>
+        </div>
+      </section>
+
+      <section class="section timeline" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <p class="eyebrow">Program roadmap</p>
+          <h2 id="timeline-title">From launch cadence to exploration scale</h2>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <span>Now</span>
+            <p>Operate Falcon, Dragon, and Starlink missions at high cadence.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Next</span>
+            <p>Iterate Starship testing, reusability, payload deployment, and orbital operations.</p>
+          </div>
+          <div class="timeline-item">
+            <span>Future</span>
+            <p>Scale lunar logistics and prepare systems for long-duration Mars ambitions.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed as an educational SpaceX projects overview landing page.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
